@@ -1,0 +1,288 @@
+<!--
+Integrantes:
+Mayta Baltazar Edemir
+Salazar Ramos Lenin Crismar
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción al Taller de Desarrollo Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header id="inicio">
+
+        <div class="cabecera-logo">
+            <img src="images/logo.png"
+                 alt="Logo del taller"
+                 width="80"
+                 height="80">
+        </div>
+
+        <div class="cabecera-titulo">
+            <h1>Taller de Desarrollo Web</h1>
+            <p>Universidad de San Francisco Xavier de Chuquisaca - Gestion 2026</p>
+        </div>
+
+        <nav>
+            <a href="#informacion">Información</a>
+            <a href="#horarios">Horarios</a>
+            <a href="#inscripcion">Inscripción</a>
+        </nav>
+    </header>
+    <main>
+        <section id="informacion">
+            <h2>1. Información general</h2>
+            <figure>
+                <img src="images/taller.jpg"
+                     alt="Imagen del taller de desarrollo web"
+                     width="700"
+                     height="300">
+                <figcaption>
+                    Laboratorio de Tecnologia y Desarrollo Web - Bloque C, USFX
+                </figcaption>
+            </figure>
+            <h3>Contenido del taller</h3>
+            <ul>
+                <li>Estructura semantica con HTMLS</li>
+                <li>Hojas de estilo en cascada (CSS)</li>
+                <li>Maquetacion con Flebox y CSS Grid </li>
+                <li>Formularios y Validacion en el cliente</li>
+            </ul>
+            <h3>Requisitos previos(en orden)</h3>
+            <ol>
+                <li>Tener aprobada la materia de programación I</li>
+                <li>Contar con un editor de código instalado</li>
+                <li>Presentar el laboratorio 1 concluido</li>
+                <li>Realizar pago de la matricula</li>
+            </ol>
+            <h3>Glosario básico</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>
+                    Lenguaje de marcado que define la estructura y el contenido.
+                </dd>
+                <dt>CSS</dt>
+                <dd>
+                    Lenguaje de estilos que define la presentacion visual.
+                </dd>
+                <dt>Responsive</dt>
+                <dd>
+                    Diseño que se adapta al tamaño de cualquier dispositivo.
+                </dd>
+            </dl>
+        </section>
+        <section id="horarios">
+            <h2>2. Horarios y módulos</h2>
+            <table>
+                <caption>
+                    Cronograma del taller(4 modulos)
+                </caption>
+                <thead>
+                    <tr>
+                        <th>Módulo</th>
+                        <th>Contenido</th>
+                        <th>Día</th>
+                        <th>Horario</th>
+                        <th>Horas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Módulo I</td>
+                        <td>Etiquetas y estructura HTML5</td>
+                        <td>Lunes</td>
+                        <td>08:00 - 10:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Listas, tablas e imágenes</td>
+                        <td>Miércoles</td>
+                        <td>08:00 - 10:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Módulo II</td>
+                        <td>Selectores y modelo de caja</td>
+                        <td>Lunes</td>
+                        <td>10:00 - 12:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Flexbox y CSS Grid</td>
+                        <td>Viernes</td>
+                        <td>10:00 - 12:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <th colspan="4">
+                            Total de horas académicas
+                        </th>
+                        <th>8</th>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                Puedes consultar más información en
+                <a href="https://www.usfx.bo"
+                   target="_blank"
+                   rel="noopener">
+                    el sitio de la USFX
+                </a>.
+            </p>
+        </section>
+        <section id="inscripcion">
+            <h2>3. Formulario de inscripción</h2>
+            <form method="POST" action="procesar.php">
+                <input type="hidden"
+                       name="taller"
+                       value="desarrollo-web">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+                    <input type="text"
+                           id="nombre"
+                           name="nombre"
+                           placeholder="Ej: Ana Perez Rojas"
+                           minlength="3"
+                           required>
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+                    <input type="email"
+                           id="correo"
+                           name="correo"
+                           placeholder="usuario@usfx.bo"
+                           required>
+                    <label for="clave">
+                        Contraseña
+                    </label>
+                    <input type="password"
+                           id="clave"
+                           name="clave"
+                           minlength="6"
+                           required>
+                    <label for="fecha">
+                   Fecha de nacimiento
+                   </label>
+                   <input type="text"
+                    id="fecha"
+                    name="fecha"
+                    placeholder="mm/dd/yyyy"
+                   required>
+                    <label for="semestre">
+                        Semestre que cursa
+                    </label>
+                    <input type="number"
+                           id="semestre"
+                           name="semestre"
+                           min="1"
+                           max="10"
+                           value="1"
+                           required>
+                    <p>Turno preferido</p>
+                    <input type="radio"
+                           id="manana"
+                           name="turno"
+                           value="mañana"
+                           required>
+                    <label for="manana">
+                        Mañana
+                    </label>
+                    <input type="radio"
+                           id="tarde"
+                           name="turno"
+                           value="tarde">
+                    <label for="tarde">
+                        Tarde
+                    </label>
+                    <input type="radio"
+                           id="noche"
+                           name="turno"
+                           value="noche">
+                    <label for="noche">
+                        Noche
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Datos académicos</legend>
+                    <label for="carrera">
+                        Carrera
+                    </label>
+                    <select id="carrera"
+                            name="carrera"
+                            required>
+                        <option value="">
+                            -- Seleccione --
+                        </option>
+                        <option value="sistemas">
+                            Ingeniería de Sistemas
+                        </option>
+                        <option value="computacion">
+                            Ciencias de la Computación
+                        </option>
+                        <option value="telecomunicaciones">
+                            Ingeniería en Telecomunicaciones
+                        </option>
+                    </select>
+                    <label for="archivo">
+                        Adjuntar certificado
+                    </label>
+                    <input type="file"
+                           id="archivo"
+                           name="archivo">
+                    <label for="comentarios">
+                        Comentarios
+                    </label>
+                    <textarea id="comentarios"
+                              name="comentarios"
+                              placeholder="Cuéntanos qué esperas del taller..."></textarea>
+                    <div class="aceptacion">
+                        <input type="checkbox"
+                               id="acepto"
+                               name="acepto"
+                               value="si"
+                               required>
+                        <label for="acepto">
+                            Acepto el reglamento del taller
+                        </label>
+                    </div>
+                </fieldset>
+                <div class="botones">
+                    <input type="submit"
+                           value="Enviar inscripción">
+                    <input type="reset"
+                           value="Limpiar">
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>
+            SIS 256 - Tecnología y Desarrollo Web - Ing. Carlos David Montellano Barriga 
+        </p>
+
+        <p>
+            <a href="https://www.usfx.bo"
+               target="_blank"
+               rel="noopener">
+                MDN Web Docs
+            </a>
+             </a>|</a>
+            <a href="https://developer.mozilla.org"
+               target="_blank"
+               rel="noopener">
+                W3Schools
+            </a>
+            </a>|</a>
+            <a href="mailto:contacto@ejemplo.com">
+                informes@usfx.bo
+            </a>
+        </p>
+    </footer>
+</body>
+</html>
